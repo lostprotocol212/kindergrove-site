@@ -1,0 +1,134 @@
+:root {
+  --paper: #f8f4ea;
+  --card: #fffdf7;
+  --ink: #273b32;
+  --muted: #55665c;
+  --sage: #446a50;
+  --sage-soft: #e3efe6;
+  --line: #d6d9cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Avenir Next Rounded", "Nunito", "Segoe UI", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+header {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 20px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  font-family: Georgia, "Iowan Old Style", serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  color: var(--sage);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px 20px 64px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f4e4bf 0%, #ece7d2 62%, #deebd9 100%);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 36px 28px;
+  margin-bottom: 28px;
+}
+
+.pill {
+  display: inline-block;
+  background: var(--sage);
+  color: #fffdf6;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Iowan Old Style", serif;
+  line-height: 1.18;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: var(--sage);
+}
+
+.notice {
+  background: var(--sage-soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 24px 0;
+}
+
+footer {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--sage);
+}
